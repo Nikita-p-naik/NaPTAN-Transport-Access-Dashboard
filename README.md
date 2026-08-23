@@ -95,23 +95,6 @@ Excel can be used to transform public-sector transport data into an
 interactive analytical dashboard
 .
 It focuses on presenting complex transport infrastructure data through clear KPIs, filters, and visualisationsthat allow users to quickly identify regional and transport-mode patterns.
-
-
-
-3
-📁 Repository Contents
-NaPTAN-Transport-Access-Dashboard/
-│
-├── NaPTAN_Dashboard.xlsx
-├── README.md
-└── Dashboard_Screenshot.png
-⭐ Skills Demonstrated
-Microsoft Excel
-Data Analysis
-Dashboard Development
-Data Visualisation
-Pivot Tables & Pivot Charts
-KPI Development
 Slicers & Interactive Reporting
 Public Transport Data Analysis
 Business/Operational Insights
