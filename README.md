@@ -8,7 +8,9 @@ NaPTAN (National Public Transport Access
 Nodes)
 data from the
 Department for Transport (DfT)
-.
+<img width="1000" height="539" alt="proj_3" src="https://github.com/user-attachments/assets/e309e8f0-6fd1-4289-aa07-cb78295e2f93" />
+
+
 The dashboard provides a high-level view of public transport infrastructure across UK regions, helping a
 Local Transport Authority Planner
 understand transport coverage, regional concentration, transportmodes, and scheduling infrastructure.
